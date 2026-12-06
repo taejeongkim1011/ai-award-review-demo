@@ -1,0 +1,267 @@
+{
+  "id": "A002",
+  "visit_date": "2026-11-24",
+  "visitors": "실사위원 갑(인사팀), 실사위원 을(교육본부)",
+  "place": "새빛동 학습센터 · 학습자 가정 1곳",
+  "env_auto": {
+    "input_address": "경기도 가상시 새빛로 120",
+    "loc": {
+      "x": 127.0,
+      "y": 37.0,
+      "address": "경기도 가상시 새빛로 120",
+      "jibun": "",
+      "sido": "경기도",
+      "sigungu": "가상시",
+      "dong": "새빛동",
+      "hdong": "새빛동",
+      "b_code": ""
+    },
+    "region_type": "중소도시",
+    "radius": 1000,
+    "schools": {
+      "초등학교": [
+        {
+          "name": "가온초등학교",
+          "dist": 300,
+          "students": 420,
+          "classes": 18
+        },
+        {
+          "name": "나래초등학교",
+          "dist": 470,
+          "students": 510,
+          "classes": 21
+        },
+        {
+          "name": "다솜초등학교",
+          "dist": 640,
+          "students": 600,
+          "classes": 24
+        },
+        {
+          "name": "라온초등학교",
+          "dist": 810,
+          "students": 690,
+          "classes": 27
+        }
+      ],
+      "중학교": [
+        {
+          "name": "가온중학교",
+          "dist": 450,
+          "students": 510,
+          "classes": 17
+        },
+        {
+          "name": "나래중학교",
+          "dist": 650,
+          "students": 570,
+          "classes": 18
+        }
+      ],
+      "고등학교": []
+    },
+    "school_source": "학교알리미 (가상 데이터)",
+    "elem_students": 2220,
+    "competitors": {
+      "학습지 A": {
+        "count": 3,
+        "capped": false,
+        "places": []
+      },
+      "학습지 B": {
+        "count": 2,
+        "capped": false,
+        "places": []
+      },
+      "학습지 C": {
+        "count": 1,
+        "capped": false,
+        "places": []
+      },
+      "공부방": {
+        "count": 4,
+        "capped": false,
+        "places": [
+          "가상 공부방 1",
+          "가상 공부방 2",
+          "가상 공부방 3",
+          "가상 공부방 4"
+        ]
+      }
+    },
+    "academies": {
+      "basis": "radius",
+      "radius": 1000,
+      "total": 91,
+      "tutoring": 63,
+      "gyoseupso": 28,
+      "density_pct": 82,
+      "n_refs": 40,
+      "max_in_refs": 120,
+      "fee_median": 240000.0,
+      "fee_n": 25,
+      "fee_pct": 87,
+      "fee_n_refs": 40,
+      "fee_area_median": 220000.0,
+      "pool": 400,
+      "pool_located": 390,
+      "areas": [
+        "새빛동"
+      ]
+    },
+    "office": "경기교육청 (가상)",
+    "fetched": "2026-11-20"
+  },
+  "compass": {
+    "ok": true,
+    "report_id": "DEMO-001",
+    "month": "2026-10",
+    "facilities": 3,
+    "facilities_detail": "",
+    "schools": {
+      "total": 6,
+      "초": 4,
+      "중": 2,
+      "고": 0,
+      "students": 2220
+    },
+    "academies": 91,
+    "academies_regular": 63,
+    "daycare": 6,
+    "edu_spend": {
+      "local": 52,
+      "national": 41
+    },
+    "resident_pop": 18950,
+    "apt_households": 5200,
+    "non_apt_households": 1300,
+    "hq": "가상본부",
+    "target_pop": 2650,
+    "expected_members": 30,
+    "expected_spm": 1.7,
+    "region_names": [
+      "경기도",
+      "가상시"
+    ],
+    "households": {
+      "키즈맘_초등생": [
+        18.2,
+        19.0,
+        20.1,
+        24.6
+      ],
+      "키즈맘_미취학": [
+        9.0,
+        9.2,
+        9.1,
+        9.4
+      ],
+      "1인가구": [
+        33.0,
+        30.0,
+        29.0,
+        25.0
+      ]
+    },
+    "housing_pct": {
+      "아파트": [
+        51.0,
+        60.2,
+        66.0,
+        88.0
+      ]
+    },
+    "card": {
+      "학문/교육": [
+        6.1,
+        6.8,
+        7.2,
+        8.9
+      ]
+    },
+    "quarters": [
+      "2025-4Q",
+      "2026-1Q",
+      "2026-2Q",
+      "2026-3Q"
+    ],
+    "trend_resident": [
+      18210,
+      18420,
+      18690,
+      18950
+    ],
+    "trend_kids_elem": [
+      23.1,
+      23.8,
+      24.2,
+      24.6
+    ],
+    "age_under10": 1800,
+    "age_10s": 2100,
+    "age_total": 18950,
+    "n_hdong": 1,
+    "missing": [],
+    "file": "지역분석_가상보고서_1.pdf",
+    "analyzed": "2026-11-20 14:00"
+  },
+  "perf": {
+    "members": 38,
+    "subjects": 71,
+    "office_avg_members": 26,
+    "office_avg_subjects": 41,
+    "tenure": 9,
+    "hq_avg_tenure": 7.5
+  },
+  "facts": [
+    {
+      "확인 항목": "학습자 관찰 노트 운영",
+      "확인 결과": "확인됨",
+      "확인 방법·메모": "최근 6개월 노트 원본 열람"
+    },
+    {
+      "확인 항목": "회원 수 변화(재건축 이후 회복)",
+      "확인 결과": "확인됨",
+      "확인 방법·메모": "지국 회원 관리 기록과 대조"
+    },
+    {
+      "확인 항목": "교육국 스터디·공유 자료",
+      "확인 결과": "확인됨",
+      "확인 방법·메모": "스터디 참석자 명단·자료 확인"
+    }
+  ],
+  "interviews": [
+    {
+      "구분": "학부모",
+      "응답자": "학부모 A",
+      "주요 내용": "아이 성향을 먼저 묻고 수업 방식을 바꿔 줌. 숙제 습관이 생김",
+      "근거": "처음 상담 때 아이 이야기를 30분 넘게 들어 주셨어요",
+      "출처": "가상 인터뷰"
+    },
+    {
+      "구분": "동료 교사",
+      "응답자": "동료 A",
+      "주요 내용": "신입 시절 상담 사례집과 스터디로 큰 도움을 받음",
+      "근거": "막히면 언제든 물어보라고 먼저 연락 주셨다",
+      "출처": "가상 인터뷰"
+    },
+    {
+      "구분": "지국장·관리자",
+      "응답자": "관리자 A",
+      "주요 내용": "회원 관리가 꼼꼼하고 지국 행사에 적극 참여. 행정 마감은 가끔 늦음",
+      "근거": "",
+      "출처": "가상 인터뷰"
+    }
+  ],
+  "qa_result": "[교육 철학·계기]\n· 아이가 '할 수 있다'고 느끼게 하는 것이 먼저라고 답함\n[일상 운영 방식]\n· 주간 계획표로 학습자별 진도·특이사항을 관리 (실물 확인)\n[학부모 소통]\n· 월 1회 학습 리포트 문자 + 분기 1회 대면 상담\n[향후 계획]\n· 교육국 신입 멘토링을 정식 프로그램으로 만들고 싶다고 함",
+  "env_judge": {
+    "area_type": "",
+    "difficulty": "",
+    "note": "",
+    "note_ver": 0,
+    "note_auto": false,
+    "note_at": ""
+  },
+  "updated": "2026-11-24 18:00"
+}
