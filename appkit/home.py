@@ -146,7 +146,7 @@ def page_settings():
                 a, b, c = st.columns(3)
                 year = a.number_input("시행 연도", min_value=2020, max_value=2100, value=int(s.get("year") or datetime.now().year))
                 rno = b.number_input("회차 (제N회)", min_value=1, max_value=100, value=int(s.get("round_no") or 1))
-                title = c.text_input("상 이름", value=s.get("award_title") or "한결교육상")
+                title = c.text_input("상 이름", value=s.get("award_title") or "사내 Award")
                 st.markdown(f'미리보기 {pill(f"제{int(rno)}회 {title}", "blue")}', unsafe_allow_html=True)
                 if st.form_submit_button("저장", type="primary", icon=":material/save:"):
                     save_settings({"year": int(year), "round_no": int(rno), "award_title": title,
@@ -309,7 +309,7 @@ def round_close(s):
                             shutil.move(str(item), str(tgt / item.name))
             shutil.copytree(CONFIG, dest / "config")
             ny, nr = int(s.get("year") or 0) + 1, int(s.get("round_no") or 0) + 1
-            title = s.get("award_title") or "한결교육상"
+            title = s.get("award_title") or "사내 Award"
             save_settings({"year": ny, "round_no": nr, "award_name": f"제{nr}회 {title}"})
             for key in ("sig", "auto_tried", "last_extract"):
                 st.session_state.pop(key, None)

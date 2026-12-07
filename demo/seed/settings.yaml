@@ -3,8 +3,8 @@
 # ── 회차 정보: 매년 여기(또는 앱의 설정 화면)만 바꾸면 앱·심사표 제목에 자동 반영 ──
 year: 2026                  # 시행 연도
 round_no: 2                 # 회차 (제N회)
-award_title: "한결교육상"
-award_name: "제2회 한결교육상"     # 자동 생성: 제{round_no}회 {award_title} (앱에서 저장 시 갱신)
+award_title: "사내 Award"
+award_name: "제2회 사내 Award"     # 자동 생성: 제{round_no}회 {award_title} (앱에서 저장 시 갱신)
 
 auto_prep: true             # 운영 앱: input/에 새 워드 파일이 들어오면 자동으로 전처리
 runs: 3                     # 독립 채점 횟수

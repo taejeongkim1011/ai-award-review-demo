@@ -1,4 +1,4 @@
-"""한결교육상 심사 시스템 — 운영 담당자용 로컬 앱
+"""사내 Award 심사 시스템 — 운영 담당자용 로컬 앱
 
 실행: 실행.bat 더블클릭  (또는  python -m streamlit run app.py)
 
@@ -21,7 +21,7 @@ demo_ensure()  # 데모: 데이터가 비어 있으면 가상 지원자 데이�
 
 LOGO = Path(__file__).parent / "assets" / "logo.png"
 
-st.set_page_config(page_title="한결교육상 심사 시스템", page_icon="📋", layout="wide",
+st.set_page_config(page_title="사내 Award 심사 시스템", page_icon="📋", layout="wide",
                    initial_sidebar_state="expanded")
 inject_css()
 
@@ -69,7 +69,7 @@ with st.sidebar:
     sub = " · ".join(x for x in ("심사 시스템", str(s.get("year") or ""),
                                  f"제{s['round_no']}회" if s.get("round_no") else "") if x)
     if LOGO.exists():
-        st.markdown(f'<div class="brand-hero"><img src="data:image/png;base64,{logo_b64(LOGO.stat().st_mtime)}" alt="한결교육상">'
+        st.markdown(f'<div class="brand-hero"><img src="data:image/png;base64,{logo_b64(LOGO.stat().st_mtime)}" alt="사내 Award">'
                     f'<div class="brand-sub">{E(sub)}</div></div>', unsafe_allow_html=True)
     else:
         st.markdown('<div class="brand-hero"><div class="brand-name" style="font-size:1.75rem;font-weight:800;'

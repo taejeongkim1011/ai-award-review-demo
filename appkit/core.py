@@ -81,8 +81,8 @@ def settings():
 def award_name(s=None):
     s = s or settings()
     if s.get("round_no"):
-        return f"제{s['round_no']}회 {s.get('award_title') or '한결교육상'}"
-    return s.get("award_name") or "한결교육상"
+        return f"제{s['round_no']}회 {s.get('award_title') or '사내 Award'}"
+    return s.get("award_name") or "사내 Award"
 
 
 def fmt_yaml_value(v):
