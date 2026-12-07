@@ -4,6 +4,10 @@ import streamlit as st
 from .core import E
 
 CSS = """<style>
+/* 한국어 단어가 중간에서 끊기지 않게 (소개 화면 전체) */
+.ab-hero, .ab-card, .ab-step, [data-testid="stMainBlockContainer"] [data-testid="stAlert"] p,
+[data-testid="stMainBlockContainer"] .muted { word-break:keep-all; overflow-wrap:break-word; }
+.ab-hero .d { max-width:none; }
 .ab-hero{background:linear-gradient(135deg,#1F2F5C,#2F5BEA);color:#fff;border-radius:16px;padding:1.6rem 1.8rem;margin-bottom:1.2rem}
 .ab-hero .k{font-size:.82rem;font-weight:700;opacity:.8;letter-spacing:.04em}
 .ab-hero .t{font-size:1.75rem;font-weight:800;margin:.25rem 0 .5rem;letter-spacing:-.02em}
@@ -59,12 +63,12 @@ def page_about(pages):
     tags = ["Python", "Streamlit", "Claude Code 서브에이전트", "LLM 루브릭 채점", "python-docx · openpyxl", "공공 API 연동"]
     st.markdown(f"""<div class="ab-hero"><div class="k">PROJECT DEMO</div>
       <div class="t">AI 보조 교육상 심사 시스템</div>
-      <div class="d">사내 교육상에 접수된 공적서 수십 건을 사람이 처음부터 모두 읽던 1차 심사를,
-      <b>루브릭 기반 AI 3회 독립 채점 + 원문 근거 검증</b>으로 보조하고,
+      <div class="d">사내 교육상에 접수된 공적서 수십 건을 사람이 처음부터 모두 읽던 1차 심사를
+      <b>루브릭 기반 AI 3회 독립 채점 + 원문 근거 검증</b>으로 보조하고,<br>
       이후 심사위원 순위 합산 · 현장실사 · 최종 결정까지 한 화면에서 운영하도록 만든 시스템입니다.</div>
       <div class="ab-tags">{"".join(f"<span>{E(t)}</span>" for t in tags)}</div></div>""", unsafe_allow_html=True)
 
-    st.info("이 데모의 회사명·상 이름·지원자·심사위원·실사 기록은 모두 **가상 데이터**입니다. "
+    st.info("이 데모의 회사명·상 이름·지원자·심사위원·실사 기록은 모두 **가상 데이터**입니다.  \n"
             "AI 채점·외부 API 호출은 실행하지 않고 미리 만들어 둔 결과를 보여 줍니다. 자유롭게 눌러 보셔도 됩니다.",
             icon=":material/science:")
 
