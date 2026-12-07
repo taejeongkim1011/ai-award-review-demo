@@ -72,7 +72,9 @@ with st.sidebar:
         st.markdown(f'<div class="brand-hero"><img src="data:image/png;base64,{logo_b64(LOGO.stat().st_mtime)}" alt="한결교육상">'
                     f'<div class="brand-sub">{E(sub)}</div></div>', unsafe_allow_html=True)
     else:
-        st.markdown(f'<div class="brand-hero"><div class="brand-name">한결교육상</div><div class="brand-sub">{E(sub)}</div></div>',
+        st.markdown('<div class="brand-hero"><div class="brand-name" style="font-size:1.75rem;font-weight:800;'
+                    'letter-spacing:-.02em;color:#1B2A4A;line-height:1.25;margin:.3rem 0 .35rem">사내 Award</div>'
+                    f'<div class="brand-sub" style="font-size:.92rem">{E(sub)}</div></div>',
                     unsafe_allow_html=True)
     def nav_link(k):
         # 현재 화면은 st-key-nav-on-* 으로, 나머지 단계 밖 메뉴는 st-key-nav-top-* 으로 감싸 CSS로 구분한다
